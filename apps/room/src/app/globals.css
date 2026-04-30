@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --vessel-bg: #0a0a0a;
+  --vessel-fg: #f5f3ee;
+  --vessel-dim: #6e6963;
+}
+
+html, body {
+  background: var(--vessel-bg);
+  color: var(--vessel-fg);
+  font-family: Georgia, Cambria, "Times New Roman", serif;
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button {
+  background: transparent;
+  border: 1px solid var(--vessel-fg);
+  color: var(--vessel-fg);
+  font-family: inherit;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+button:hover {
+  background: var(--vessel-fg);
+  color: var(--vessel-bg);
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}

@@ -1,0 +1,24 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "verbatimModuleSyntax": false,
+    "noEmit": true,
+    "incremental": true,
+    "jsx": "preserve",
+    "plugins": [{ "name": "next" }],
+    "paths": {
+      "@/*": ["./src/*"],
+      "@vessel/shared": ["../../packages/shared/src/index.ts"],
+      "@vessel/shared/*": ["../../packages/shared/src/*"],
+      "@vessel/persona": ["../../packages/persona/src/index.ts"],
+      "@vessel/persona/*": ["../../packages/persona/src/*"],
+      "@vessel/three-d": ["../../packages/three-d/src/index.ts"],
+      "@vessel/three-d/*": ["../../packages/three-d/src/*"]
+    }
+  },
+  "include": ["next-env.d.ts", "src/**/*", ".next/types/**/*.ts"],
+  "exclude": ["node_modules"]
+}

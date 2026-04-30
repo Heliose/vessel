@@ -1,0 +1,39 @@
+{
+  "name": "vessel",
+  "private": true,
+  "version": "0.1.0",
+  "description": "VESSEL — AI agent personifying a target company's data center infrastructure.",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev -w @vessel/web",
+    "dev:room": "npm run dev -w @vessel/room",
+    "dev:control": "npm run dev -w @vessel/control",
+    "build:web": "npm run build -w @vessel/web",
+    "build": "npm run build --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "init": "node scripts/init.mjs",
+    "db:setup": "tsx --env-file=.env scripts/db-setup.ts",
+    "seed:shell": "tsx --env-file=.env scripts/seed-shell.ts",
+    "dryrun": "tsx --env-file=.env scripts/dryrun.ts"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "@types/node": "^22.10.0"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.40.0",
+    "better-sqlite3": "^11.7.0",
+    "drizzle-orm": "^0.36.4",
+    "drizzle-kit": "^0.28.1",
+    "zod": "^3.24.1",
+    "jose": "^5.9.6"
+  }
+}

@@ -1,0 +1,12 @@
+node_modules
+dist
+.next
+.turbo
+.env
+.env.local
+*.db
+*.db-journal
+*.log
+data/cache
+.vessel/
+.DS_Store
